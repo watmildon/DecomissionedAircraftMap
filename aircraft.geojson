@@ -34848,6 +34848,27 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          24.7258338,
+          42.2630751
+        ]
+      },
+      "properties": {
+        "model:wikidata": "Q17417537",
+        "aircraft:type": "military",
+        "description": "MiG-21bis 388 (white)",
+        "historic": "aircraft",
+        "manufacturer:wikidata": "Q188508",
+        "manufacturer:wikipedia": "en:Mikoyan",
+        "name": "MiG-21bis",
+        "name:bg": "МиГ-21бис",
+        "@id": "node/14405710270"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           14.942208,
           50.4654901
         ]
