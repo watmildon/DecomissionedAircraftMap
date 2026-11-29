@@ -2518,6 +2518,7 @@
       },
       "properties": {
         "model:wikidata": "Q688148",
+        "aircraft:type": "military",
         "historic": "aircraft",
         "layer": "1",
         "model:wikipedia": "es:Pilatus PC-7",
