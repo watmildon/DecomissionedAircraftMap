@@ -31168,6 +31168,97 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          0.1273364,
+          52.0927823
+        ]
+      },
+      "properties": {
+        "model:wikidata": "Q921047",
+        "aircraft:type": "airliner",
+        "historic": "aircraft",
+        "manufacturer": "Britten-Norman",
+        "manufacturer:wikidata": "Q920995",
+        "manufacturer:wikipedia": "en:Britten-Norman",
+        "model": "Trislander",
+        "model:wikipedia": "en:Britten-Norman Trislander",
+        "name": "Britten-Norman Trislander",
+        "start_date": "1977",
+        "@id": "node/13194788734"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.1284189,
+          52.0930618
+        ]
+      },
+      "properties": {
+        "model:wikidata": "Q947947",
+        "aircraft:type": "jet;airliner",
+        "historic": "aircraft",
+        "manufacturer": "Vickers",
+        "manufacturer:wikidata": "Q13220673",
+        "manufacturer:wikipedia": "en:Vickers",
+        "model": "VC-10",
+        "model:wikipedia": "en:Vickers VC10",
+        "name": "Vickers Super VC-10",
+        "start_date": "1965",
+        "@id": "node/13194788737"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.127966,
+          52.0928874
+        ]
+      },
+      "properties": {
+        "model:wikidata": "Q1423689",
+        "aircraft:type": "airliner;jet",
+        "historic": "aircraft",
+        "manufacturer": "Hawker Siddeley",
+        "manufacturer:wikidata": "Q952062",
+        "manufacturer:wikipedia": "en:Hawker Siddeley",
+        "model": "Trident_2E",
+        "model:wikipedia": "en:Hawker Siddeley Trident",
+        "name": "Hawker Siddeley Trident 2E",
+        "start_date": "1967",
+        "@id": "node/13194788738"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.1275917,
+          52.0927826
+        ]
+      },
+      "properties": {
+        "model:wikidata": "Q6504",
+        "aircraft:type": "jet;airliner",
+        "historic": "aircraft",
+        "manufacturer": "British Aircraft Corporation",
+        "manufacturer:wikidata": "Q655224",
+        "manufacturer:wikipedia": "en:British Aircraft Corporation",
+        "model": "1-11",
+        "name": "BAC 1-11 510ED",
+        "start_date": "1969",
+        "@id": "node/13194788739"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -79.5899606,
           42.876812
         ]
@@ -34863,6 +34954,73 @@
         "name": "MiG-21bis",
         "name:bg": "МиГ-21бис",
         "@id": "node/14405710270"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.1369564,
+          52.0970015
+        ]
+      },
+      "properties": {
+        "model:wikidata": "Q6505",
+        "aircraft:type": "airliner;jet",
+        "description": "Concorde 101 was the second British-built Concorde. It was the fastest Concorde ever, at Mach 2.23 (1,450 mph, 2330 kph). It was used only for testing and never carried passengers",
+        "historic": "aircraft",
+        "model": "Concorde",
+        "model:wikipedia": "en:Concorde",
+        "name": "Concorde 101",
+        "start_date": "1971",
+        "tourism": "attraction",
+        "@id": "node/14430403808"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.1303317,
+          52.0938069
+        ]
+      },
+      "properties": {
+        "model:wikidata": "Q106340396",
+        "aircraft:type": "airliner",
+        "historic": "aircraft",
+        "manufacturer": "de Havilland",
+        "manufacturer:wikidata": "Q283666",
+        "manufacturer:wikipedia": "en:De Havilland",
+        "model": "Dove_6",
+        "name": "de Havilland Dove 6",
+        "start_date": "1948",
+        "@id": "node/14430403810"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.1288792,
+          52.0932129
+        ]
+      },
+      "properties": {
+        "model:wikidata": "Q26159",
+        "aircraft:type": "airliner;jet",
+        "historic": "aircraft",
+        "manufacturer": "De Havilland",
+        "manufacturer:wikidata": "Q283666",
+        "manufacturer:wikipedia": "en:De Havilland",
+        "model": "Comet_4",
+        "model:wikipedia": "en:De Havilland Comet",
+        "name": "De Havilland Comet 4",
+        "start_date": "1958",
+        "@id": "node/14430403811"
       }
     },
     {
