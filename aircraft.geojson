@@ -40228,7 +40228,7 @@
         "aircraft": "fixed_wing",
         "aircraft:role": "fighter",
         "aircraft:type": "F-4J Phantom II",
-        "description:en": "United States Navy F-4J, Number153072",
+        "description:en": "United States Navy F-4J, Number 153072",
         "historic": "aircraft",
         "name": "McDonnell Douglas F-4J Phantom II \"Blue Angels\"",
         "old_operator": "United States Navy (USN)",
@@ -48716,23 +48716,6 @@
         "ref": "4004",
         "website": "https://muzeumsp.pl/eksponaty/smiglowiec-wsparcia-mi-24-nr-4004/",
         "@id": "way/1483841728"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          16.1197604,
-          49.1732614
-        ]
-      },
-      "properties": {
-        "wikidata": "Q66499239",
-        "aircraft:type": "military;helicopter",
-        "historic": "aircraft",
-        "name": "Mil Mi-24V Hind 0705",
-        "@id": "way/1484249878"
       }
     },
     {
