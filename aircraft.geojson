@@ -10132,6 +10132,23 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          74.9716365,
+          46.859241
+        ]
+      },
+      "properties": {
+        "model:wikidata": "Q150609",
+        "historic": "aircraft",
+        "model": "МиГ-21",
+        "model:wikipedia": "ru:МиГ-21",
+        "@id": "node/5790240814"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           21.0661864,
           52.1815519
         ]
@@ -19088,8 +19105,9 @@
       "properties": {
         "model:wikidata": "Q150609",
         "aircraft:type": "military",
+        "description": "A vadászgépek egy magán telephely területén, szabad téren állnak. A kerítésen kívülről bárki, bármikor, ingyen megnézheti őket.",
         "historic": "aircraft",
-        "name": "MiG-21 vadászrepülő",
+        "name": "MiG-21 vadászrepülők",
         "ref": "9604",
         "source": "https://szeged365.hu/2021/01/25/a-nap-fotoja-vadaszgepek-szalltak-le-szegeden/",
         "tourism": "attraction",
