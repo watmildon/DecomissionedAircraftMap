@@ -25518,6 +25518,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          2.4675828,
+          48.7845927
+        ]
+      },
+      "properties": {
+        "wikidata": "Q169438",
+        "artwork_type": "installation",
+        "historic": "aircraft",
+        "name": "Fouga Majister",
+        "tourism": "artwork",
+        "@id": "node/11985527998"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -110.8658992,
           32.1403907
         ]
