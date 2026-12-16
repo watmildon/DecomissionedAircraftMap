@@ -35762,28 +35762,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          17.938687,
-          59.6400088
-        ]
-      },
-      "properties": {
-        "wikidata": "Q250939",
-        "model:wikidata": "Q9384411",
-        "wikipedia": "sv:Jumbo Hostel",
-        "aircraft:type": "airliner",
-        "building": "hotel",
-        "historic": "aircraft",
-        "name": "Jumbo Hostel",
-        "ref": "747-212B",
-        "start_date": "1976",
-        "@id": "way/174125986"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           9.7091752,
           52.3471899
         ]
