@@ -8183,25 +8183,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          32.3572164,
-          50.5848984
-        ]
-      },
-      "properties": {
-        "subject:wikidata": "Q192779",
-        "historic": "memorial",
-        "memorial": "aircraft",
-        "name": "Пам'ятник Ту-16П",
-        "name:uk": "Пам'ятник Ту-16П",
-        "subject:wikipedia": "uk:Ту-16",
-        "@id": "node/5213295689"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -169.066744,
           65.778253
         ]
@@ -36875,6 +36856,26 @@
         "tourism": "attraction",
         "wheelchair": "no",
         "@id": "way/203829902"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.3571217,
+          50.5848843
+        ]
+      },
+      "properties": {
+        "subject:wikidata": "Q192779",
+        "historic": "memorial",
+        "memorial": "aircraft",
+        "name": "Пам'ятник Ту-16П",
+        "name:uk": "Пам'ятник Ту-16П",
+        "subject:wikipedia": "uk:Ту-16",
+        "tourism": "attraction",
+        "@id": "way/204862963"
       }
     },
     {
