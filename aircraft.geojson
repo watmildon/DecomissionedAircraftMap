@@ -7924,6 +7924,7 @@
       },
       "properties": {
         "model:wikidata": "Q18015272",
+        "aircraft:type": "military",
         "historic": "aircraft",
         "manufacturer": "Beechcraft",
         "model": "C-45",
@@ -47251,9 +47252,15 @@
       },
       "properties": {
         "model:wikidata": "Q164523",
+        "aircraft:type": "jet",
+        "description": "Aeronave histórica Northrop T-38 do Museu do Ar em exposição estática.",
+        "description:en": "Historic Northrop T-38 aircraft of the Museu do Ar on static display.",
+        "description:pt": "Aeronave histórica Northrop T-38 do Museu do Ar em exposição estática.",
         "historic": "aircraft",
         "manufacturer": "Northrop",
         "model": "T-38",
+        "operator": "Museu do Ar",
+        "operator:wikidata": "Q6940587",
         "tourism": "attraction",
         "@id": "way/1470146033"
       }
