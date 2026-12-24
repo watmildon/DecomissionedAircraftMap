@@ -28749,8 +28749,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          138.5388653,
-          -34.9376922
+          138.5389521,
+          -34.9376082
         ]
       },
       "properties": {
@@ -28758,6 +28758,7 @@
         "aircraft:type": "military",
         "fixme": "Exact position might be a little off?",
         "historic": "aircraft",
+        "level": "0",
         "manufacturer:wikidata": "Q5195090",
         "ref": "G-EAOU",
         "@id": "node/12841541251"
