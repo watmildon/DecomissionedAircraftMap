@@ -49515,6 +49515,23 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -1.3219985,
+          60.5941076
+        ]
+      },
+      "properties": {
+        "wikidata": "Q143117295",
+        "historic": "aircraft",
+        "name": "F-BMCY",
+        "ref": "https://aviation-safety.net/wikibase/328118",
+        "@id": "way/1597745216"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           6.9633611,
           49.6859166
         ]
