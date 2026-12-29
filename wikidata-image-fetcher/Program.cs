@@ -4,8 +4,7 @@ using System.Net.Http;
 using System.Threading.Tasks;
 using Newtonsoft.Json.Linq;
 using Newtonsoft.Json;
-using SixLabors.ImageSharp;
-using SixLabors.ImageSharp.Processing;
+using ImageMagick;
 using System.Collections.Immutable;
 using System.Text.RegularExpressions;
 
@@ -436,9 +435,11 @@ class Program
 
                 response.EnsureSuccessStatusCode();
 
+                MagickFormat format = GetThumbnailFormat(response.Content.Headers.ContentType?.MediaType);
+
                 await using (Stream contentStream = await response.Content.ReadAsStreamAsync())
                 {
-                    using (Image image = Image.Load(contentStream))
+                    using (var image = new MagickImage(contentStream, format))
                     {
                         ScaleAndSaveImage(wikidataId, image, 100);
                         Console.WriteLine($"Image saved: {wikidataId} ({imageName})");
@@ -464,15 +465,28 @@ class Program
         return FetchOutcome.TransientError;
     }
 
-    private static void ScaleAndSaveImage(string imageName, Image image, int newWidth)
+    // Commons serves thumbnails as ordinary web formats. Naming the format keeps
+    // ImageMagick from guessing, so its many obscure decoders, where most of its
+    // security bugs turn up, are never used on downloaded data.
+    private static MagickFormat GetThumbnailFormat(string? mediaType) => mediaType switch
     {
-        // Calculate the new height to maintain aspect ratio
-        int newHeight = (int)(image.Height * (newWidth / (float)image.Width));
+        "image/jpeg" => MagickFormat.Jpeg,
+        "image/png" => MagickFormat.Png,
+        "image/webp" => MagickFormat.WebP,
+        "image/gif" => MagickFormat.Gif,
+        _ => throw new NotSupportedException($"Unexpected thumbnail type: {mediaType ?? "none"}"),
+    };
 
-        // Resize the image while maintaining quality
-        image.Mutate(x => x.Resize(newWidth, newHeight));
+    private static void ScaleAndSaveImage(string imageName, MagickImage image, uint newWidth)
+    {
+        // JPEG has no transparency, so put transparent images on white
+        image.BackgroundColor = MagickColors.White;
+        image.Alpha(AlphaAction.Remove);
 
-        image.Save($"{s_ImagesFolder}{imageName}.jpg");
+        // A height of 0 keeps the aspect ratio
+        image.Resize(newWidth, 0);
+
+        image.Write($"{s_ImagesFolder}{imageName}.jpg", MagickFormat.Jpeg);
     }
 
     private static readonly string OverpassQuery = """
