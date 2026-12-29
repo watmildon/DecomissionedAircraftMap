@@ -8184,30 +8184,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -169.066744,
-          65.778253
-        ]
-      },
-      "properties": {
-        "model:wikidata": "Q662591",
-        "wikipedia": "en:Big Diomede#Lisunov Li-2 crash",
-        "crash_site": "aircraft",
-        "historic": "aircraft_wreck",
-        "image": "https://i.imgur.com/Ct4BGjK.jpg",
-        "model": "LI-2",
-        "name": "Ли-2",
-        "name:en": "Li-2 wreck",
-        "name:ru": "Ли-2",
-        "tourism": "attraction",
-        "wreck:date_crash": "1971-06-13",
-        "@id": "node/5233488426"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -0.465268,
           51.3563473
         ]
@@ -26126,24 +26102,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          22.0542962,
-          50.5586059
-        ]
-      },
-      "properties": {
-        "model:wikidata": "Q106417105",
-        "historic": "aircraft",
-        "name": "TS-11 Iskra bis B",
-        "ref": "721",
-        "tourism": "attraction",
-        "@id": "node/12166181388"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           17.7951499,
           47.0301603
         ]
@@ -35040,6 +34998,24 @@
         "name": "De Havilland Comet 4",
         "start_date": "1958",
         "@id": "node/14430403811"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          99.9627002,
+          12.3905342
+        ]
+      },
+      "properties": {
+        "model:wikidata": "Q906937",
+        "aircraft:type": "airliner",
+        "description": "Abandoned 747",
+        "historic": "aircraft",
+        "start_date": "2023",
+        "@id": "node/14527974173"
       }
     },
     {
